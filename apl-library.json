@@ -1,0 +1,20 @@
+{
+  "name": "pythinkingcleaner",
+  "package": "pythinkingcleaner",
+  "version": "1.0.0",
+  "title": "مكتبة pythinkingcleaner للغة APL",
+  "description": "مكتبة pythinkingcleaner للغة APL. كلمات عربية للغة APL تلف حزمة pythinkingcleaner.",
+  "entry": "pythinkingcleaner_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pythinkingcleaner"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pythinkingcleaner"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pythinkingcleaner"
+}
